@@ -6,5 +6,9 @@
   way so that nothing of the game's has to be replaced or switched off for good.
 * If a later version of the game keeps its portraits differently, the mod says so in the log and on its
   page, and leaves them to the game.
-* **Windows and Linux:** it is plain C# and asks only the game itself for things (no shader, no library
-  of its own), so it should work there as on a Mac; it has been run on a Mac only.
+* **Windows:** tried on Windows 11 (KSP 1.12.5, Direct3D 11, an NVIDIA GeForce RTX 4080 SUPER, 2026-10-09)
+  with one kerbal in the Kerbal X's pod on the pad: its page reported "1 portrait inside at 60 a second each
+  (0.37 ms a picture); 0.13 ms a frame, 2.2% of the time, at 177 frames a second", and the log had nothing
+  from it. Not tried there: several portraits, kerbals outside, a long flight.
+* **Linux:** it is plain C# and asks only the game itself for things (no shader, no library of its own), so
+  it should work there as on a Mac and Windows; it has never been run there.
