@@ -45,7 +45,7 @@ Drag a slider, or type a number into the box beside it.
 | System | |
 | --- | --- |
 | Mac | Made and tried here. |
-| Windows | Tried on Windows 11 (KSP 1.12.5): one portrait at 60 pictures a second, 0.13 ms a frame, by the mod's own report on its page. |
+| Windows | 0.1.2 tried on Windows 11 (KSP 1.12.5): one portrait at 60 pictures a second, 0.13 ms a frame, by the mod's own report on its page. What 0.2.0 adds (smooth edges, the heads' ride) has not been run there. |
 | Linux | **Never run.** It is plain C# with no shader or library of its own. |
 
 More: [how it works](How-it-works),

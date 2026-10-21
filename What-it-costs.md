@@ -24,5 +24,14 @@ installed):
   helmet, five cameras' worth, 1.7 ms a picture on the launch pad. With a share of 3% that portrait got
   19 pictures a second where the game gives it 8. `Kerbals outside too` leaves those to the game.
 
+**Three aboard, measured again (2026-10-19, 0.2.0 with its smooth edges and the ride; a Kerbal X on the pad with three in its pod,
+Natural Light's light in at the windows):** at 1280 x 720 the game's gallery shows two portraits at once (the third by its
+arrows), and the mod draws those two, at 35 to 41 pictures a second each, 0.77 to 0.79 ms a frame at 41 frames a second (its 3%
+share). A picture taken apart (the same picture twelve times over, the main thread's time): 0.26 ms as it is; 0.20 without the
+cockpit sun's soft shadows; 0.21 without the lamps (four windows' light and the cockpit's own four, all lighting the portraits'
+layer); 0.11 with nothing to draw at all, which is the camera's own work; 0.23 to 0.24 with the smooth edges off. So nothing in
+it is waste to be cut: the shadows and the lamps are what the portraits look like, the rest is the game's camera itself, and the
+smoothing costs a tenth.
+
 Frame by frame (a recording locked to 60 frames a second, two kerbals in a Kerbal X on the pad): with
 the mod the picture in each portrait changed in 84 and 88 of 89 frames; drawn by the game, in 9 and 11.
