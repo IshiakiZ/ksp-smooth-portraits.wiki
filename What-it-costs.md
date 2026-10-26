@@ -35,3 +35,19 @@ smoothing costs a tenth.
 
 Frame by frame (a recording locked to 60 frames a second, two kerbals in a Kerbal X on the pad): with
 the mod the picture in each portrait changed in 84 and 88 of 89 frames; drawn by the game, in 9 and 11.
+
+**Last moments (2026-10-25, 0.3.0, the Mac, the development build; Kerbal X with two in its pod):**
+
+* **Taken ahead**, while a crash is near: 1.7 to 2.0 ms a kerbal's four pictures, at the end of a frame, each kerbal's every quarter of a
+  second (47 and 48 sets in six seconds for two kerbals); the frames' median 28 to 30 ms either way, the same as without.
+* **At a death**, with the pictures taken ahead: 4 to 7 ms for the two copies in a rehearsal (each copy 1.5 to 3 ms: copying the
+  picture's mask and the name tag a few tenths, putting it on the canvas a few tenths, its feed a millisecond), 4.2 to 14.7 ms in
+  real crashes, where the frame the crew died in took 150 to 430 ms with the crash itself. Fragmentation's frame clock through the
+  same crash with it and without: the worst frames 168 and 154 ms against 158 and 148. A kerbal outside: 4.8 ms.
+* **Taken at the death**, with none taken ahead: 20 to 26 ms for two (the first picture of a frame waits while the scene is made
+  ready for drawing: 11 to 17 ms; each after it 1 to 2). It was 36 to 44 ms before the cabin's sun was kept rather than looked for
+  among every object at each death, and the copy made of only what it draws (the whole portrait, buttons and meters, was 8 to 10 ms).
+* **The first death of a session** pays the code's first run (36 ms measured); a copy made and put away unseen a few seconds into a
+  flight pays it there instead.
+* While it plays: the copy has a canvas of its own, so that its changes every frame are batched alone and not with the game's
+  whole interface.
